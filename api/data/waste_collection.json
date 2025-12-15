@@ -1,0 +1,92 @@
+{
+  "HSR Layout": {
+    "generated_kg": 850,
+    "collected_kg": 720,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "Marathahalli": {
+    "generated_kg": 920,
+    "collected_kg": 780,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "Tin Factory": {
+    "generated_kg": 650,
+    "collected_kg": 600,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "KR Puram": {
+    "generated_kg": 750,
+    "collected_kg": 620,
+    "collection_frequency": "alternate_days",
+    "last_collection": "2025-12-14"
+  },
+  "Hebbal": {
+    "generated_kg": 500,
+    "collected_kg": 480,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "Yeshwanthpur": {
+    "generated_kg": 680,
+    "collected_kg": 650,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "Jalahalli": {
+    "generated_kg": 580,
+    "collected_kg": 500,
+    "collection_frequency": "alternate_days",
+    "last_collection": "2025-12-14"
+  },
+  "Rajajinagar": {
+    "generated_kg": 720,
+    "collected_kg": 690,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "Malleshwaram": {
+    "generated_kg": 600,
+    "collected_kg": 580,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "Banashankari": {
+    "generated_kg": 780,
+    "collected_kg": 720,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "Jayanagar": {
+    "generated_kg": 650,
+    "collected_kg": 630,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "BTM Layout": {
+    "generated_kg": 890,
+    "collected_kg": 750,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "Koramangala": {
+    "generated_kg": 950,
+    "collected_kg": 820,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "Indiranagar": {
+    "generated_kg": 800,
+    "collected_kg": 770,
+    "collection_frequency": "daily",
+    "last_collection": "2025-12-15"
+  },
+  "Whitefield": {
+    "generated_kg": 1100,
+    "collected_kg": 880,
+    "collection_frequency": "alternate_days",
+    "last_collection": "2025-12-14"
+  }
+}

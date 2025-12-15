@@ -1,0 +1,92 @@
+{
+  "HSR Layout": {
+    "supply_hours": 2,
+    "frequency": "alternate_days",
+    "source": "Cauvery",
+    "reliability": 0.65
+  },
+  "Marathahalli": {
+    "supply_hours": 1.5,
+    "frequency": "alternate_days",
+    "source": "Cauvery",
+    "reliability": 0.60
+  },
+  "Tin Factory": {
+    "supply_hours": 2,
+    "frequency": "daily",
+    "source": "Cauvery",
+    "reliability": 0.70
+  },
+  "KR Puram": {
+    "supply_hours": 1,
+    "frequency": "alternate_days",
+    "source": "Borewell",
+    "reliability": 0.55
+  },
+  "Hebbal": {
+    "supply_hours": 3,
+    "frequency": "daily",
+    "source": "Cauvery",
+    "reliability": 0.80
+  },
+  "Yeshwanthpur": {
+    "supply_hours": 2.5,
+    "frequency": "daily",
+    "source": "Cauvery",
+    "reliability": 0.75
+  },
+  "Jalahalli": {
+    "supply_hours": 2,
+    "frequency": "alternate_days",
+    "source": "Borewell",
+    "reliability": 0.65
+  },
+  "Rajajinagar": {
+    "supply_hours": 3,
+    "frequency": "daily",
+    "source": "Cauvery",
+    "reliability": 0.85
+  },
+  "Malleshwaram": {
+    "supply_hours": 3.5,
+    "frequency": "daily",
+    "source": "Cauvery",
+    "reliability": 0.90
+  },
+  "Banashankari": {
+    "supply_hours": 2,
+    "frequency": "daily",
+    "source": "Cauvery",
+    "reliability": 0.70
+  },
+  "Jayanagar": {
+    "supply_hours": 3,
+    "frequency": "daily",
+    "source": "Cauvery",
+    "reliability": 0.85
+  },
+  "BTM Layout": {
+    "supply_hours": 1.5,
+    "frequency": "alternate_days",
+    "source": "Cauvery",
+    "reliability": 0.60
+  },
+  "Koramangala": {
+    "supply_hours": 2,
+    "frequency": "daily",
+    "source": "Cauvery",
+    "reliability": 0.75
+  },
+  "Indiranagar": {
+    "supply_hours": 2.5,
+    "frequency": "daily",
+    "source": "Cauvery",
+    "reliability": 0.80
+  },
+  "Whitefield": {
+    "supply_hours": 1,
+    "frequency": "alternate_days",
+    "source": "Borewell",
+    "reliability": 0.50
+  }
+}
